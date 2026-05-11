@@ -1,0 +1,64 @@
+{
+  "total_requests": 2000,
+  "successful": 2000,
+  "failed": 0,
+  "success_rate": 1.0,
+  "elapsed_s": 13.065310955047607,
+  "throughput_rps": 153.07710676624401,
+  "latency": {
+    "avg_ms": 795.58,
+    "p50_ms": 201.09,
+    "p95_ms": 3007.8,
+    "p99_ms": 4826.11,
+    "max_ms": 9638.99,
+    "min_ms": 200.04
+  },
+  "retries": {
+    "total_extra_attempts": 24,
+    "max_attempts": 2
+  },
+  "load_distribution": {
+    "1": 496,
+    "2": 508,
+    "0": 483,
+    "3": 513
+  },
+  "strategies_seen": {
+    "load_aware": 2000
+  },
+  "workers": [
+    {
+      "id": 0,
+      "healthy": true,
+      "active_requests": 0,
+      "total_processed": 483,
+      "avg_latency_ms": 1754.1,
+      "gpu_utilization": 0.0
+    },
+    {
+      "id": 1,
+      "healthy": true,
+      "active_requests": 0,
+      "total_processed": 496,
+      "avg_latency_ms": 2295.22,
+      "gpu_utilization": 0.0
+    },
+    {
+      "id": 2,
+      "healthy": true,
+      "active_requests": 0,
+      "total_processed": 508,
+      "avg_latency_ms": 3142.7,
+      "gpu_utilization": 0.0
+    },
+    {
+      "id": 3,
+      "healthy": true,
+      "active_requests": 0,
+      "total_processed": 513,
+      "avg_latency_ms": 2301.71,
+      "gpu_utilization": 0.0
+    }
+  ],
+  "max_gpu_utilization": 0.0
+}

@@ -1,0 +1,46 @@
+{
+  "total_requests": 1000,
+  "successful": 1000,
+  "failed": 0,
+  "success_rate": 1.0,
+  "elapsed_s": 271.8793807029724,
+  "throughput_rps": 3.6781016545439966,
+  "latency": {
+    "avg_ms": 138505.48,
+    "p50_ms": 139367.33,
+    "p95_ms": 248536.69,
+    "p99_ms": 265496.2,
+    "max_ms": 267535.68,
+    "min_ms": 3429.4
+  },
+  "retries": {
+    "total_extra_attempts": 0,
+    "max_attempts": 1
+  },
+  "load_distribution": {
+    "0": 500,
+    "1": 500
+  },
+  "strategies_seen": {
+    "least_connections": 1000
+  },
+  "workers": [
+    {
+      "id": 0,
+      "healthy": true,
+      "active_requests": 0,
+      "total_processed": 500,
+      "avg_latency_ms": 266324.11,
+      "gpu_utilization": 0.0
+    },
+    {
+      "id": 1,
+      "healthy": true,
+      "active_requests": 0,
+      "total_processed": 500,
+      "avg_latency_ms": 240178.03,
+      "gpu_utilization": 0.0
+    }
+  ],
+  "max_gpu_utilization": 0.0
+}

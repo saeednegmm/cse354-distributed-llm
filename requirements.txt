@@ -1,0 +1,23 @@
+# --- Core (always required) ----------------------------------------
+# Nothing here - the in-process simulator runs on the standard library
+# only. Real LLM and RAG dependencies are listed below; install them
+# selectively to match the mode you want.
+
+# --- Distributed mode (HTTP servers + load test) -------------------
+fastapi>=0.110
+uvicorn[standard]>=0.27
+pydantic>=2.0
+requests>=2.31
+
+# --- Real LLM inference --------------------------------------------
+# Install with `pip install -r requirements.txt` if USE_REAL_LLM=1
+transformers>=4.40
+torch>=2.0
+
+# --- Real RAG (vector retrieval) -----------------------------------
+# Install if USE_REAL_RAG=1
+sentence-transformers>=2.7
+faiss-cpu>=1.7
+
+# --- Dev / tests ---------------------------------------------------
+# (nothing required - tests use the standard `unittest` framework)

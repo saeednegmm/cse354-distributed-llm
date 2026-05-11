@@ -1,0 +1,79 @@
+1
+00:00:00,000 --> 00:00:06,000
+CSE354 — Distributed LLM Inference System
+
+2
+00:00:06,000 --> 00:00:12,000
+Scheduler · Load balancer · 4 GPU workers · RAG · Fault tolerance
+
+3
+00:00:12,000 --> 00:00:18,000
+The full project sits in one folder — let's run it
+
+4
+00:00:18,000 --> 00:00:24,000
+Demo 1: in-process pipeline, 500 user requests, 4 workers
+
+5
+00:00:24,000 --> 00:00:30,000
+Load balancer strategy: least-connections
+
+6
+00:00:30,000 --> 00:00:38,000
+Each worker simulates GPU inference + a RAG retrieval step
+
+7
+00:00:38,000 --> 00:00:46,000
+Result: 500/500 successful · throughput, p50/p95/p99 latency, even distribution
+
+8
+00:00:46,000 --> 00:00:54,000
+Demo 2: fault tolerance — 2000 requests, one worker killed mid-test
+
+9
+00:00:54,000 --> 00:01:02,000
+Health monitor detects the failure within ~0.5 s
+
+10
+00:01:02,000 --> 00:01:10,000
+Scheduler retries the in-flight tasks on healthy workers
+
+11
+00:01:10,000 --> 00:01:18,000
+Worker is revived after 1 s — load rebalances automatically
+
+12
+00:01:18,000 --> 00:01:28,000
+Result: 2000/2000 successful · ~25 retries · zero lost requests
+
+13
+00:01:28,000 --> 00:01:36,000
+Metrics for both runs are saved as JSON in results/
+
+13a
+00:01:36,000 --> 00:01:44,000
+Real-LLM proof — distilgpt2 + sentence-transformers RAG (no simulation)
+
+13b
+00:01:44,000 --> 00:01:52,000
+Same scheduler and load balancer, real generated answers
+
+14
+00:01:52,000 --> 00:02:00,000
+Project report — architecture, design choices, results
+
+15
+00:02:00,000 --> 00:02:08,000
+Load-balancer strategies · scheduler retry logic · scaling experiments
+
+16
+00:02:08,000 --> 00:02:16,000
+Presentation deck — 12 slides covering the same material
+
+17
+00:02:16,000 --> 00:02:24,000
+14 unit tests · all passing
+
+18
+00:02:24,000 --> 00:02:34,000
+CSE354 — Group project · thanks for watching

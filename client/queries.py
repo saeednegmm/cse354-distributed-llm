@@ -1,0 +1,28 @@
+"""Pool of natural-language queries used by the load generator."""
+
+QUERY_POOL = [
+    "What is round robin load balancing?",
+    "How does least connections routing work?",
+    "Explain load-aware request routing.",
+    "What is a heartbeat in distributed systems?",
+    "How does task reassignment recover from a failed worker?",
+    "What is GPU utilisation and why does it matter?",
+    "Define throughput in a request response system.",
+    "What is p95 latency?",
+    "Compare horizontal and vertical scaling.",
+    "What is fault tolerance?",
+    "What is Retrieval-Augmented Generation?",
+    "What is a vector database?",
+    "Why use sentence-transformers for embeddings?",
+    "What does FAISS do?",
+    "Explain top-k retrieval.",
+    "How does tokenisation work in a transformer?",
+    "What is greedy decoding?",
+    "Why cache the embedding model?",
+    "What is a circuit breaker?",
+    "What does graceful degradation mean?",
+    "How does backpressure work in a pipeline?",
+    "Explain sharding and replication.",
+    "What is an idempotent request?",
+    "What is a health check endpoint?",
+]
