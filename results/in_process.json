@@ -3,14 +3,14 @@
   "successful": 1000,
   "failed": 0,
   "success_rate": 1.0,
-  "elapsed_s": 3.23162841796875,
-  "throughput_rps": 309.44151698868683,
+  "elapsed_s": 3.4457614421844482,
+  "throughput_rps": 290.21161701956004,
   "latency": {
-    "avg_ms": 725.34,
-    "p50_ms": 210.16,
-    "p95_ms": 2215.61,
-    "p99_ms": 2817.94,
-    "max_ms": 3203.14,
+    "avg_ms": 723.63,
+    "p50_ms": 202.01,
+    "p95_ms": 2016.24,
+    "p99_ms": 2988.96,
+    "max_ms": 3197.62,
     "min_ms": 200.1
   },
   "retries": {
@@ -19,13 +19,13 @@
   },
   "load_distribution": {
     "0": 128,
-    "1": 123,
-    "4": 125,
-    "2": 123,
-    "3": 128,
-    "5": 120,
-    "6": 125,
-    "7": 128
+    "3": 125,
+    "2": 125,
+    "1": 125,
+    "4": 114,
+    "5": 129,
+    "6": 128,
+    "7": 126
   },
   "strategies_seen": {
     "load_aware": 1000
@@ -36,63 +36,63 @@
       "healthy": true,
       "active_requests": 0,
       "total_processed": 128,
-      "avg_latency_ms": 1245.33,
+      "avg_latency_ms": 1605.15,
       "gpu_utilization": 0.0
     },
     {
       "id": 1,
       "healthy": true,
       "active_requests": 0,
-      "total_processed": 123,
-      "avg_latency_ms": 1084.58,
+      "total_processed": 125,
+      "avg_latency_ms": 1744.23,
       "gpu_utilization": 0.0
     },
     {
       "id": 2,
       "healthy": true,
       "active_requests": 0,
-      "total_processed": 123,
-      "avg_latency_ms": 1325.77,
+      "total_processed": 125,
+      "avg_latency_ms": 1232.8,
       "gpu_utilization": 0.0
     },
     {
       "id": 3,
       "healthy": true,
       "active_requests": 0,
-      "total_processed": 128,
-      "avg_latency_ms": 1882.69,
+      "total_processed": 125,
+      "avg_latency_ms": 1423.07,
       "gpu_utilization": 0.0
     },
     {
       "id": 4,
       "healthy": true,
       "active_requests": 0,
-      "total_processed": 125,
-      "avg_latency_ms": 1326.92,
+      "total_processed": 114,
+      "avg_latency_ms": 1844.37,
       "gpu_utilization": 0.0
     },
     {
       "id": 5,
       "healthy": true,
       "active_requests": 0,
-      "total_processed": 120,
-      "avg_latency_ms": 1403.47,
+      "total_processed": 129,
+      "avg_latency_ms": 1691.75,
       "gpu_utilization": 0.0
     },
     {
       "id": 6,
       "healthy": true,
       "active_requests": 0,
-      "total_processed": 125,
-      "avg_latency_ms": 1300.07,
+      "total_processed": 128,
+      "avg_latency_ms": 2041.68,
       "gpu_utilization": 0.0
     },
     {
       "id": 7,
       "healthy": true,
       "active_requests": 0,
-      "total_processed": 128,
-      "avg_latency_ms": 1260.62,
+      "total_processed": 126,
+      "avg_latency_ms": 1781.54,
       "gpu_utilization": 0.0
     }
   ],
