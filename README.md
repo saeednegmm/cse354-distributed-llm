@@ -22,15 +22,15 @@ reassignment, and a full performance metrics layer.
 - **Fault tolerance** (`fault_tolerance/health_monitor.py`): heartbeat
   thread that flips workers down when stale and back up when revived.
 - **Real RAG** with `sentence-transformers + FAISS` (with a zero-deps
-  keyword fallback so the project runs out of the box).
-- **Real LLM** via `transformers` (`distilgpt2` by default — small
+  keyword fallback so the project runs without optional deps).
+- **Real LLM** via `transformers` (`distilgpt2` by default, small
   enough to run on CPU; with a stub fallback for high-concurrency
   load tests).
 - **Two deployment modes**:
-  - **In-process** threaded simulation (`python main.py`) — easiest
-    way to run 1000+ concurrent users on a laptop.
+  - **In-process** threaded simulation (`python main.py`): the
+    easiest way to run 1000+ concurrent users on a laptop.
   - **Distributed HTTP** (FastAPI workers + scheduler in separate
-    processes) — closer to a real distributed system, can be split
+    processes): closer to a real distributed system, can be split
     across machines.
 - **Performance metrics** including throughput, p50/p95/p99 latency,
   GPU utilisation, retry counts, and per-worker load distribution.
@@ -87,9 +87,9 @@ distributed_llm_system/
 
 Python 3.9 or newer is required. Verify with `python --version`.
 
-The project runs **out of the box on the standard library only** — the
-real LLM and RAG layers are optional. Install the deps that match the
-mode you want to demo:
+The project runs on the standard library only; the real LLM and
+RAG layers are optional. Install the deps that match the mode you
+want to demo:
 
 ```bash
 # Clone / extract the project, then:
@@ -109,7 +109,7 @@ If you only want the simulated mode, you can skip the install entirely.
 
 ## Running the project
 
-### 1. Quickest demo — in-process simulation
+### 1. Quickest demo (in-process simulation)
 
 ```bash
 python main.py --users 100 --workers 4 --strategy round_robin
@@ -197,8 +197,8 @@ Workflow:
 
 Outputs:
 
-- `results/vllm_distributed.json` — metrics summary
-- `results/vllm_samples.jsonl` — first 10 successful Q/A pairs
+- `results/vllm_distributed.json`: metrics summary
+- `results/vllm_samples.jsonl`: first 10 successful Q/A pairs
 
 See [`OLLAMA_SETUP.md`](OLLAMA_SETUP.md) for the complete recipe
 including the Thunder CLI install, port forwarding, and a local

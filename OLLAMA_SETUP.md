@@ -15,8 +15,8 @@ back ends.
 
 Two runners are provided:
 
-- `run_ollama_test.py` — single Ollama backend (local or one VM).
-- `run_thunder_ollama_test.py` — N Ollama VMs, one worker per VM,
+- `run_ollama_test.py`: single Ollama backend (local or one VM).
+- `run_thunder_ollama_test.py`: N Ollama VMs, one worker per VM,
   intended for the 1000-user load test.
 
 ---
