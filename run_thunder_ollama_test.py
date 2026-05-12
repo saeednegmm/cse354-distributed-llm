@@ -15,6 +15,14 @@ import sys
 import time
 from concurrent.futures import ThreadPoolExecutor, as_completed
 
+# Use Windows' native certificate store so HTTPS to Thunder's gateway
+# validates without bundling extra certs. Harmless on Linux/macOS.
+try:
+    import truststore
+    truststore.inject_into_ssl()
+except ImportError:
+    pass
+
 os.environ.setdefault("USE_REAL_RAG", "true")
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
